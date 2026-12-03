@@ -1,0 +1,6 @@
+{
+  "uuid": "roda-conversora@local",
+  "name": "Roda conversora",
+  "description": "Hold Shift while dragging files from Files to open a conversion wheel.",
+  "shell-version": ["50"]
+}

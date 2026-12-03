@@ -1,5 +1,7 @@
 # Open Tangerine
 
+> **Este é um fork.** Em 2026-12 foi adicionada uma roda de conversão para GNOME (Shift + arrastar): veja [Desktop/gnome](Desktop/gnome/README.md). O restante deste README é do projeto original.
+
 <a href="https://www.trymacapps.com" target="_blank" rel="noopener">
   <img src="https://www.trymacapps.com/badge.png" alt="Featured on TryMacApps" width="200" height="67" />
 </a>

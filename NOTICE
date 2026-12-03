@@ -3,3 +3,5 @@ GPL-3.0-only. See LICENSE.
 Native app substantially based on Satsuma, Copyright 2026 plyght, MIT.
 See THIRD_PARTY_NOTICES.md and NativeApp/LICENSE.
 Independent of Tangerine; no endorsement implied.
+
+Desktop/gnome/ (GNOME drag wheel), added 2026-12 by josemurilors in this fork. GPL-3.0-only.
